@@ -11,13 +11,13 @@ Which factors drive the price per square metre of houses sold in England and Wal
 
 ## Contents
 
-1. [Marker's Quickstart](#markers-quickstart)
+1. [Installing the package for analysis](#installing-the-package-for-analysis)
 2. [Project structure](#project-structure)
 3. [Data description](#data-description)
 4. [Analysis summary](#analysis-summary): [EDA](#1-exploratory-data-analysis-and-cleaning), [modelling](#2-modelling), [interpretation](#3-model-interpretation), [conclusion](#4-conclusion-and-next-steps)
 5. [AI use statement](#ai-use-statement)
 
-## Marker's Quickstart
+## Installing the package for analysis
 
 Requires [conda](https://docs.conda.io/) (or Miniforge/Mamba). Run all commands from the repository root.
 
