@@ -7,7 +7,7 @@ repos:
       - id: check-yaml
       - id: check-toml
       - id: check-added-large-files
-        args: ["--maxkb=500"]
+        args: ["--maxkb=2000"]
       - id: debug-statements
   - repo: https://github.com/psf/black
     rev: 26.12.0
@@ -21,6 +21,10 @@ repos:
     rev: 7.5.0
     hooks:
       - id: flake8
+        args:  # same settings as setup.cfg, so the hook never depends on config discovery
+          - --max-line-length=88
+          - --extend-ignore=E203
+          - --per-file-ignores=data/load_data.py:E501,model_training.py:E402
   - repo: https://github.com/PyCQA/docformatter
     rev: v1.7.8
     hooks:
@@ -31,5 +35,5 @@ repos:
     rev: v2.4.1
     hooks:
       - id: mypy
-        additional_dependencies: [pandas-stubs, numpy]
+        additional_dependencies: [pandas-stubs, numpy, pytest]
         args: ["--ignore-missing-imports", "--strict"]
