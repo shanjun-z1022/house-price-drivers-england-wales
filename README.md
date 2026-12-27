@@ -96,7 +96,3 @@ Source: [House Price per Square Metre in England and Wales](https://data.london.
 - The 2024 version (used here) replaces `id` with `lmk_key` (the EPC identifier), and may use a newer local authority code than `lad21cd`.
 - The data is uncorrected, so it includes null, zero and implausible prices and floor areas.
 - Public EPC data starts in 2008, so the match rate is very low before then.
-
-## AI use statement
-
-I used AI to help me check some of the codes I wrote, debug and fix my coding errors, and do a final round of check of my figures, numbers and tables in the report before report submission.
