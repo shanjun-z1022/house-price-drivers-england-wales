@@ -1,0 +1,9 @@
+model,parameter,value
+GLM,alpha,1e-06
+GLM,l1_ratio,0.0
+GLM splines,alpha,1e-06
+GLM splines,l1_ratio,0.0
+LGBM,learning_rate,0.02
+LGBM,n_estimators,578.0
+LGBM,num_leaves,255.0
+LGBM,min_child_weight,10.0
