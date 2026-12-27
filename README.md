@@ -1,8 +1,6 @@
-# EDS D100/D400 final project
+# Predicting house price per square metre in England and Wales (gamma GLM vs LightGBM).
 
-Predicting house price per square metre in England and Wales (gamma GLM vs LightGBM).
-
-## Marker's Quickstart
+## Instructions
 
 Requires [conda](https://docs.conda.io/) (or Miniforge/Mamba). Run all commands from the repository root.
 
